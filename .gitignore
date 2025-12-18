@@ -1,0 +1,7 @@
+# OS / editor
+.DS_Store
+thumbs.db
+
+# node / builds
+node_modules/
+dist/
